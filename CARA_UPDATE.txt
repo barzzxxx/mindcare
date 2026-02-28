@@ -1,0 +1,53 @@
+========================================
+CARA UPDATE KE VERSI 2.0
+========================================
+
+LANGKAH MUDAH:
+
+1. BACKUP DATABASE LAMA
+   - Buka phpMyAdmin
+   - Export database 'mental_health_expert'
+   - Simpan sebagai backup
+
+2. JALANKAN UPDATE SQL
+   - Buka phpMyAdmin
+   - Pilih database 'mental_health_expert'
+   - Klik tab "SQL"
+   - Buka file: sql/update_fitur_baru.sql
+   - Copy semua isinya
+   - Paste di phpMyAdmin
+   - Klik "Go"
+
+3. SELESAI!
+   - Refresh browser
+   - Login sebagai user
+   - Lihat menu baru: Mood Tracker, Self-Care
+   - Cek dropdown: Profil Saya
+
+========================================
+FITUR BARU YANG DITAMBAHKAN:
+========================================
+
+✅ Mood Tracker - Jurnal harian dengan grafik
+✅ Self-Care Tips - 10+ panduan kesehatan mental
+✅ Profil Lengkap - Data pribadi & kontak darurat
+✅ Catatan Pribadi - Di setiap hasil konsultasi
+✅ Reminder - Badge jika 14+ hari tidak konsultasi
+✅ Perbandingan Status - Tren naik/turun
+
+========================================
+TROUBLESHOOTING:
+========================================
+
+❌ Menu baru tidak muncul?
+   → Clear cache browser (Ctrl+F5)
+
+❌ Error saat buka halaman baru?
+   → Pastikan sudah jalankan update SQL
+
+❌ Grafik tidak muncul?
+   → Check koneksi internet (Chart.js dari CDN)
+
+========================================
+DOKUMENTASI LENGKAP: FITUR_BARU.md
+========================================

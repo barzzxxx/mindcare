@@ -1,0 +1,302 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    MINDCARE v2.0 - STRUKTUR FITUR                            ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                              LANDING PAGE                                    │
+│                          (index.php)                                         │
+│                                                                              │
+│  [Masuk] ──────────────────────────────────────────► [Daftar Gratis]       │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                    ┌───────────────┴───────────────┐
+                    │                               │
+                    ▼                               ▼
+        ┌───────────────────┐           ┌───────────────────┐
+        │   LOGIN ADMIN     │           │   LOGIN USER      │
+        │ admin@mental.id   │           │ budi@email.com    │
+        └───────────────────┘           └───────────────────┘
+                    │                               │
+                    ▼                               ▼
+
+╔═══════════════════════════════╗   ╔═══════════════════════════════════════╗
+║      ADMIN DASHBOARD          ║   ║         USER DASHBOARD                ║
+╠═══════════════════════════════╣   ╠═══════════════════════════════════════╣
+║                               ║   ║                                       ║
+║ 📊 Statistik                  ║   ║ 👋 Welcome Message                    ║
+║ 📈 Grafik Distribusi          ║   ║ 🔔 Reminder Badge (14+ hari)          ║
+║ 📋 Konsultasi Terbaru         ║   ║                                       ║
+║                               ║   ║ 📊 Stats Cards:                       ║
+║ Menu:                         ║   ║    • Total Konsultasi                 ║
+║ • Dashboard                   ║   ║    • Tanggal                          ║
+║ • Penyakit (CRUD)             ║   ║    • CF Terakhir                      ║
+║ • Gejala (CRUD)               ║   ║                                       ║
+║ • CF Pakar (CRUD)             ║   ║ 🎯 Quick Actions (4 Cards):           ║
+║ • Konsultasi (View All)       ║   ║    ┌──────────┬──────────┐            ║
+║                               ║   ║    │ 😊 Mood  │ 💡 Self  │            ║
+║                               ║   ║    │ Tracker  │  Care    │            ║
+║                               ║   ║    ├──────────┼──────────┤            ║
+║                               ║   ║    │ 👤 Profil│ 💬 Konsul│            ║
+║                               ║   ║    │   Saya   │  tasi    │            ║
+║                               ║   ║    └──────────┴──────────┘            ║
+║                               ║   ║                                       ║
+║                               ║   ║ 💚 Status Mental Terakhir:            ║
+║                               ║   ║    • Emoji visual                     ║
+║                               ║   ║    • Nama penyakit                    ║
+║                               ║   ║    • CF % dengan badge                ║
+║                               ║   ║    • Interpretasi                     ║
+║                               ║   ║                                       ║
+║                               ║   ║ 📈 Grafik Riwayat CF:                 ║
+║                               ║   ║    • Line chart 10 data               ║
+║                               ║   ║    • Tooltip interaktif               ║
+║                               ║   ║                                       ║
+║                               ║   ║ 📋 Riwayat Konsultasi (5 terakhir)   ║
+║                               ║   ║                                       ║
+╚═══════════════════════════════╝   ╚═══════════════════════════════════════╝
+                                                    │
+                    ┌───────────────────────────────┼───────────────────────────────┐
+                    │                               │                               │
+                    ▼                               ▼                               ▼
+
+        ┌───────────────────┐         ┌───────────────────┐         ┌───────────────────┐
+        │   😊 MOOD TRACKER │         │  💡 SELF-CARE     │         │  👤 PROFIL SAYA   │
+        │   (FITUR BARU)    │         │  (FITUR BARU)     │         │  (FITUR BARU)     │
+        ├───────────────────┤         ├───────────────────┤         ├───────────────────┤
+        │                   │         │                   │         │                   │
+        │ 📝 Form Input:    │         │ 🎯 Filter:        │         │ 📋 Data Pribadi:  │
+        │  • Slider 1-10    │         │  • Semua          │         │  • Nama           │
+        │  • Emoji dinamis  │         │  • Mindfulness    │         │  • Email          │
+        │  • Catatan        │         │  • Stress Mgmt    │         │  • Tgl Lahir      │
+        │  • Aktivitas      │         │  • Sleep Hygiene  │         │  • Gender         │
+        │                   │         │  • Exercise       │         │  • Pekerjaan      │
+        │ 📊 Statistik:     │         │  • Nutrition      │         │  • No. Telp       │
+        │  • Rata-rata      │         │  • Social         │         │  • Alamat         │
+        │  • Tertinggi      │         │  • Breathing      │         │                   │
+        │  • Terendah       │         │                   │         │ 🏥 Riwayat Medis  │
+        │  • Total hari     │         │ 📚 10+ Tips:      │         │                   │
+        │                   │         │  • Card design    │         │ 🚨 Kontak Darurat │
+        │ 📈 Grafik:        │         │  • Icon & durasi  │         │  • Nama           │
+        │  • Line chart     │         │  • Konten lengkap │         │  • Telepon        │
+        │  • 30 hari        │         │  • Instruksi      │         │  • Hubungan       │
+        │  • Color-coded    │         │                   │         │                   │
+        │                   │         │ 📞 Hotline:       │         │ 🔒 Disclaimer     │
+        │ 📜 Riwayat:       │         │  • 119 ext 8      │         │                   │
+        │  • Timeline       │         │  • Into The Light │         │ [Simpan]          │
+        │  • Emoji per hari │         │  • LSM JBS        │         │                   │
+        │                   │         │                   │         │                   │
+        └───────────────────┘         └───────────────────┘         └───────────────────┘
+
+
+                    ┌───────────────────────────────┐
+                    │   💬 KONSULTASI               │
+                    ├───────────────────────────────┤
+                    │                               │
+                    │ 📋 20 Gejala dengan Slider    │
+                    │ 🎚️ CF User (0.2 - 1.0)        │
+                    │ 🧮 Perhitungan CF Otomatis    │
+                    │                               │
+                    └───────────────┬───────────────┘
+                                    │
+                                    ▼
+                    ┌───────────────────────────────┐
+                    │   📊 HASIL KONSULTASI         │
+                    ├───────────────────────────────┤
+                    │                               │
+                    │ 🎯 Diagnosis:                 │
+                    │  • Nama penyakit              │
+                    │  • CF hasil (%)               │
+                    │  • Interpretasi               │
+                    │  • Badge level                │
+                    │                               │
+                    │ 📊 Grafik CF per Penyakit     │
+                    │                               │
+                    │ 📋 Tabel Gejala:              │
+                    │  • CF User                    │
+                    │  • CF Pakar                   │
+                    │  • CF Gejala                  │
+                    │                               │
+                    │ 🔄 Perbandingan Status:       │
+                    │  (FITUR BARU)                 │
+                    │  • CF Sebelumnya vs Sekarang  │
+                    │  • Badge Naik/Turun/Stabil    │
+                    │  • Interpretasi Perubahan     │
+                    │                               │
+                    │ 📝 Catatan Pribadi:           │
+                    │  (FITUR BARU)                 │
+                    │  • Form textarea              │
+                    │  • Editable                   │
+                    │  • Timestamp                  │
+                    │                               │
+                    │ 📖 Kesimpulan                 │
+                    │ 📚 Tentang Penyakit           │
+                    │ 💡 Saran & Rekomendasi        │
+                    │ ⚠️ Disclaimer                 │
+                    │                               │
+                    │ [Konsultasi Baru] [Riwayat]  │
+                    │ [Cetak Hasil]                 │
+                    │                               │
+                    └───────────────────────────────┘
+
+
+                    ┌───────────────────────────────┐
+                    │   🕐 RIWAYAT KONSULTASI       │
+                    ├───────────────────────────────┤
+                    │                               │
+                    │ 📈 Grafik Tren CF:            │
+                    │  (FITUR BARU)                 │
+                    │  • Line chart semua data      │
+                    │  • Gradient fill              │
+                    │  • Color-coded points         │
+                    │                               │
+                    │ 📊 Statistik:                 │
+                    │  • Rata-rata CF               │
+                    │  • CF Tertinggi               │
+                    │  • CF Terendah                │
+                    │  • Tren (Naik/Turun/Stabil)   │
+                    │                               │
+                    │ 🔍 Search Bar                 │
+                    │                               │
+                    │ 📋 Tabel Riwayat:             │
+                    │  • Kode konsultasi            │
+                    │  • Tanggal                    │
+                    │  • Diagnosis                  │
+                    │  • CF Hasil                   │
+                    │  • Interpretasi               │
+                    │  • [Detail]                   │
+                    │                               │
+                    │ 📄 Pagination                 │
+                    │                               │
+                    └───────────────────────────────┘
+
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                           DATABASE STRUCTURE                              ║
+╠═══════════════════════════════════════════════════════════════════════════╣
+║                                                                           ║
+║  📊 TABEL LAMA (v1.0):                                                    ║
+║  ├─ users                                                                 ║
+║  ├─ penyakit                                                              ║
+║  ├─ gejala                                                                ║
+║  ├─ cf_pakar                                                              ║
+║  ├─ konsultasi                                                            ║
+║  └─ konsultasi_detail                                                     ║
+║                                                                           ║
+║  ✨ TABEL BARU (v2.0):                                                    ║
+║  ├─ mood_tracker          ← Jurnal harian mood                           ║
+║  ├─ konsultasi_catatan    ← Catatan pribadi                              ║
+║  ├─ self_care_tips        ← Tips kesehatan mental                        ║
+║  └─ user_reminder         ← Reminder (reserved)                          ║
+║                                                                           ║
+║  🔄 UPDATE TABEL users:                                                   ║
+║  └─ +9 kolom baru (tanggal_lahir, gender, pekerjaan, dll)                ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                          NAVIGATION STRUCTURE                             ║
+╠═══════════════════════════════════════════════════════════════════════════╣
+║                                                                           ║
+║  USER NAVBAR:                                                             ║
+║  ┌─────────────────────────────────────────────────────────────────────┐ ║
+║  │ 🏠 Dashboard │ 💬 Konsultasi │ 😊 Mood │ 💡 Self-Care │ 🕐 Riwayat │ ║
+║  │                                                                       │ ║
+║  │                                          👤 [User Name ▼]            │ ║
+║  │                                              ├─ 👤 Profil Saya       │ ║
+║  │                                              └─ 🚪 Keluar            │ ║
+║  └─────────────────────────────────────────────────────────────────────┘ ║
+║                                                                           ║
+║  ADMIN NAVBAR:                                                            ║
+║  ┌─────────────────────────────────────────────────────────────────────┐ ║
+║  │ 📊 Dashboard │ 🏥 Penyakit │ 📋 Gejala │ 📈 CF Pakar │ 📄 Konsultasi│ ║
+║  │                                                                       │ ║
+║  │                                          👤 [Admin Name ▼]           │ ║
+║  │                                              └─ 🚪 Keluar            │ ║
+║  └─────────────────────────────────────────────────────────────────────┘ ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                            FITUR HIGHLIGHTS                               ║
+╠═══════════════════════════════════════════════════════════════════════════╣
+║                                                                           ║
+║  ✨ FITUR BARU v2.0:                                                      ║
+║                                                                           ║
+║  1. 😊 MOOD TRACKER                                                       ║
+║     • Jurnal harian dengan slider 1-10                                   ║
+║     • Emoji dinamis berdasarkan mood                                     ║
+║     • Grafik tren 30 hari (Chart.js)                                     ║
+║     • Statistik lengkap                                                  ║
+║                                                                           ║
+║  2. 💡 SELF-CARE TIPS                                                     ║
+║     • 10+ tips dengan 7 kategori                                         ║
+║     • Filter & search                                                    ║
+║     • Hotline darurat                                                    ║
+║                                                                           ║
+║  3. 👤 PROFIL LENGKAP                                                     ║
+║     • Data pribadi detail                                                ║
+║     • Riwayat medis                                                      ║
+║     • Kontak darurat                                                     ║
+║                                                                           ║
+║  4. 📝 CATATAN PRIBADI                                                    ║
+║     • Refleksi di hasil konsultasi                                       ║
+║     • Editable kapan saja                                                ║
+║                                                                           ║
+║  5. 🔔 REMINDER                                                           ║
+║     • Badge otomatis 14+ hari                                            ║
+║                                                                           ║
+║  6. 🔄 PERBANDINGAN STATUS                                                ║
+║     • Tracking progress                                                  ║
+║     • Tren naik/turun/stabil                                             ║
+║                                                                           ║
+║  7. 📊 GRAFIK & ANALYTICS                                                 ║
+║     • Status mental terakhir                                             ║
+║     • Grafik riwayat CF                                                  ║
+║     • Grafik tren lengkap                                                ║
+║     • Quick actions cards                                                ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════════════════
+                            TEKNOLOGI STACK
+═══════════════════════════════════════════════════════════════════════════
+
+  Frontend:
+  • HTML5, CSS3
+  • Bootstrap 5.3.2
+  • Bootstrap Icons
+  • Chart.js 4.4.0
+  • Vanilla JavaScript
+  • Google Fonts (Inter)
+
+  Backend:
+  • PHP 8 Native
+  • MySQL / MariaDB
+  • PDO (Prepared Statements)
+
+  Design:
+  • Gradient design
+  • Responsive layout
+  • Smooth animations
+  • Color-coded elements
+
+═══════════════════════════════════════════════════════════════════════════
+                              VERSION INFO
+═══════════════════════════════════════════════════════════════════════════
+
+  Version: 2.0.0
+  Release Date: 28 Februari 2024
+  Status: ✅ PRODUCTION READY
+
+  Changes:
+  • 6 fitur utama baru
+  • 7 enhancements
+  • 4 tabel database baru
+  • 9 kolom baru di users
+  • 10 file baru
+  • 6 file modified
+  • ~2,500+ lines of code
+
+═══════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,244 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    ADMIN QUICK GUIDE - MindCare v2.1                         ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          🔐 LOGIN ADMIN                                      │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+URL: http://localhost/mental-health-expert/login.php
+
+Email: admin@mental.id
+Password: password
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                     📊 DASHBOARD ANALYTICS (BARU!)                           │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Setelah login, Anda akan melihat:
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  STATS CARDS (4 cards):                                                     │
+│  ┌──────────────┬──────────────┬──────────────┬──────────────┐             │
+│  │ Total User   │ Total Kons   │ User Aktif   │ Kons Hari Ini│             │
+│  │     XX       │     XX       │     XX       │     XX       │             │
+│  └──────────────┴──────────────┴──────────────┴──────────────┘             │
+│                                                                              │
+│  GRAFIK TREN KONSULTASI (30 hari):                                          │
+│  ┌────────────────────────────────────────────────────────────┐             │
+│  │                    📈 Line Chart                           │             │
+│  │  Menampilkan tren konsultasi harian                       │             │
+│  │  Hover untuk lihat detail per hari                        │             │
+│  └────────────────────────────────────────────────────────────┘             │
+│                                                                              │
+│  ┌─────────────────────────┬─────────────────────────────────┐             │
+│  │ TOP 10 GEJALA           │ RATA-RATA CF PER GANGGUAN       │             │
+│  │ • G01 - Sulit tidur     │ • Stres: 65% (Yakin)            │             │
+│  │ • G03 - Cemas berlebih  │ • Kecemasan: 72% (Yakin)        │             │
+│  │ • G04 - Sulit konsentr  │ • Depresi: 58% (Cukup Yakin)    │             │
+│  │ • ...                   │ • ...                           │             │
+│  └─────────────────────────┴─────────────────────────────────┘             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+MANFAAT:
+✓ Monitoring real-time (konsultasi hari ini)
+✓ Analisis tren (naik/turun)
+✓ Identifikasi gejala populer
+✓ Evaluasi akurasi diagnosis
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                     👥 MANAJEMEN USER (BARU!)                                │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+AKSES: Klik "Manajemen User" di sidebar
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  FITUR:                                                                     │
+│                                                                              │
+│  1. DAFTAR USER                                                             │
+│     ┌────────────────────────────────────────────────────────────────┐     │
+│     │ # │ Nama      │ Email         │ Role  │ Konsultasi │ Aksi    │     │
+│     ├───┼───────────┼───────────────┼───────┼────────────┼─────────┤     │
+│     │ 1 │ Admin     │ admin@...     │ Admin │     0      │ ✏️ 🗑️  │     │
+│     │ 2 │ Budi      │ budi@...      │ User  │     5      │ ✏️ 🗑️  │     │
+│     └────────────────────────────────────────────────────────────────┘     │
+│                                                                              │
+│  2. TAMBAH USER BARU                                                        │
+│     • Klik tombol "Tambah User"                                             │
+│     • Isi form: Nama, Email, Role, Password                                 │
+│     • Klik "Simpan"                                                         │
+│                                                                              │
+│  3. EDIT USER                                                               │
+│     • Klik icon ✏️ (pensil)                                                 │
+│     • Edit data yang perlu diubah                                           │
+│     • Password opsional (kosongkan jika tidak ubah)                         │
+│     • Klik "Simpan"                                                         │
+│                                                                              │
+│  4. HAPUS USER                                                              │
+│     • Klik icon 🗑️ (trash)                                                  │
+│     • Konfirmasi penghapusan                                                │
+│     • User + semua konsultasinya akan terhapus                              │
+│     • TIDAK BISA hapus akun sendiri (proteksi)                              │
+│                                                                              │
+│  5. SEARCH USER                                                             │
+│     • Ketik nama atau email di search box                                   │
+│     • Klik search atau Enter                                                │
+│     • Hasil akan difilter                                                   │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          🎯 USE CASES                                        │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+SCENARIO 1: Tambah Admin Baru
+  1. Klik "Manajemen User"
+  2. Klik "Tambah User"
+  3. Isi: Nama, Email, Role = Admin, Password
+  4. Simpan
+  5. Admin baru bisa login
+
+SCENARIO 2: Reset Password User
+  1. Klik "Manajemen User"
+  2. Cari user yang lupa password
+  3. Klik icon ✏️ (edit)
+  4. Isi password baru
+  5. Simpan
+  6. Beritahu user password barunya
+
+SCENARIO 3: Hapus User Spam
+  1. Klik "Manajemen User"
+  2. Identifikasi user spam (0 konsultasi, email aneh)
+  3. Klik icon 🗑️ (delete)
+  4. Konfirmasi
+  5. User terhapus
+
+SCENARIO 4: Monitoring User Aktif
+  1. Lihat dashboard
+  2. Cek "User Aktif (30 Hari)"
+  3. Bandingkan dengan "Total Pengguna"
+  4. Hitung retention rate
+
+SCENARIO 5: Analisis Gejala Populer
+  1. Lihat dashboard
+  2. Scroll ke "Top 10 Gejala"
+  3. Identifikasi gejala yang paling sering
+  4. Gunakan untuk evaluasi basis pengetahuan
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          🔒 KEAMANAN                                         │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+PROTEKSI YANG DITERAPKAN:
+
+✓ Self-Protection
+  → Admin tidak bisa hapus akun sendiri
+  → Mencegah kehilangan akses admin
+
+✓ Password Security
+  → Hash dengan bcrypt (cost 10)
+  → Password tidak pernah ditampilkan
+  → Update password opsional
+
+✓ SQL Injection Protection
+  → Prepared statements untuk semua query
+  → Parameter binding
+
+✓ XSS Protection
+  → Sanitize semua output
+  → htmlspecialchars untuk user input
+
+✓ Role-Based Access
+  → requireAdmin() untuk semua halaman admin
+  → Session validation
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          ⚠️ PERHATIAN                                        │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+JANGAN:
+✗ Hapus user sembarangan (cek dulu total konsultasinya)
+✗ Buat terlalu banyak admin (security risk)
+✗ Share password admin (gunakan akun masing-masing)
+✗ Hapus akun sendiri (sistem akan tolak)
+
+LAKUKAN:
+✓ Backup database sebelum hapus user
+✓ Monitor dashboard secara rutin
+✓ Gunakan password yang kuat
+✓ Logout setelah selesai
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          🐛 TROUBLESHOOTING                                  │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+MASALAH: Grafik tidak muncul
+SOLUSI:
+  • Cek koneksi internet (Chart.js dari CDN)
+  • Pastikan ada data konsultasi
+  • Buka Console browser (F12) untuk error
+
+MASALAH: Tidak bisa hapus user
+SOLUSI:
+  • Pastikan bukan akun sendiri
+  • Cek Console browser untuk error
+  • Pastikan MySQL running
+
+MASALAH: Modal tidak muncul
+SOLUSI:
+  • Pastikan Bootstrap JS loaded
+  • Refresh halaman (Ctrl+F5)
+  • Cek Console untuk error
+
+MASALAH: Data tidak update
+SOLUSI:
+  • Refresh halaman
+  • Clear cache browser
+  • Cek apakah form tersubmit
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          📚 DOKUMENTASI                                      │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+BACA DOKUMENTASI LENGKAP:
+
+• FITUR_ADMIN_BARU.md    → Detail lengkap fitur admin
+• SUMMARY_ADMIN.md       → Summary pengembangan
+• CHANGELOG.md           → History perubahan
+• README.md              → Overview sistem
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          ✅ CHECKLIST                                        │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+TESTING DASHBOARD:
+□ Login sebagai admin
+□ Stats cards menampilkan angka yang benar
+□ Grafik tren muncul
+□ Top 10 gejala terurut
+□ Avg CF per penyakit akurat
+□ Tooltip grafik berfungsi
+
+TESTING MANAJEMEN USER:
+□ Menu "Manajemen User" muncul
+□ Daftar user muncul lengkap
+□ Search berfungsi
+□ Tambah user baru berhasil
+□ Edit user berhasil
+□ Hapus user berhasil (kecuali diri sendiri)
+□ Pagination berfungsi
+□ Flash message muncul
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          🎉 SELESAI!                                         │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Fitur admin baru sudah siap digunakan!
+
+Version: 2.1.0
+Status: ✅ PRODUCTION READY
+Date: 28 Februari 2024
+
+Happy Administrating! 🚀
+
+═══════════════════════════════════════════════════════════════════════════════
